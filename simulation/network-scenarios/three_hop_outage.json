@@ -1,0 +1,13 @@
+{
+  "scenario_id": "SIM_NET_THREE_HOP_01",
+  "is_simulated": true,
+  "disclaimer": "SIMULATED network topology for testing store-and-forward logic only. Does not replace physical Android Nearby Connections verification.",
+  "nodes": ["SIM_DEVICE_A_CITIZEN", "SIM_DEVICE_B_RELAY", "SIM_DEVICE_C_GATEWAY"],
+  "edges": [
+    { "from": "SIM_DEVICE_A_CITIZEN", "to": "SIM_DEVICE_B_RELAY", "hop": 1, "disconnect_after_ack": true },
+    { "from": "SIM_DEVICE_B_RELAY", "to": "SIM_DEVICE_C_GATEWAY", "hop": 2, "disconnect_after_ack": false }
+  ],
+  "direct_a_to_c_connected": false,
+  "max_hops": 6,
+  "ttl_seconds": 86400
+}

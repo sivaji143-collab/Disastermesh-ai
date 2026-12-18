@@ -1,0 +1,25 @@
+{
+  "scenario_id": "SIM_FLOOD_VIJAYAWADA_01",
+  "is_simulated": true,
+  "label": "SIMULATED FLOOD SCENARIO — Krishna River Basin",
+  "reports": [
+    {
+      "sender_device_id": "SIM_DEVICE_A_01",
+      "original_language": "te",
+      "original_message": "భారీ వరద నీరు మొదటి అంతస్తుకు చేరింది, డాబా పై 6 మంది చిక్కుకున్నారు.",
+      "latitude": 16.5015,
+      "longitude": 80.6312,
+      "manual_location": "SIMULATED: Krishna Lanka Bund Rd",
+      "is_simulated": true
+    },
+    {
+      "sender_device_id": "SIM_DEVICE_B_02",
+      "original_language": "hi",
+      "original_message": "बाढ़ का पानी बढ़ रहा है, 4 लोग और 1 घायल बुजुर्ग फंसे हैं।",
+      "latitude": 16.5190,
+      "longitude": 80.6540,
+      "manual_location": "SIMULATED: Gandhi Nagar Low-Lying Sector",
+      "is_simulated": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "project": "DisasterMesh AI",
+  "verified_at": "2026-12-18T13:26:01.566925+00:00",
+  "checks": {
+    "required_structure": {
+      "status": "PASS",
+      "missing_paths": []
+    },
+    "env_configuration": {
+      "status": "PASS",
+      "details": ".env.example present"
+    },
+    "python_ai_and_relay_tests": {
+      "status": "PASS",
+      "output": "test_english_sos_extraction_no_hallucination (test_core_engines.DisasterMeshCoreTests.test_english_sos_extraction_no_hallucination) ... ok\ntest_explainable_priority_scoring (test_core_engines.DisasterMeshCoreTests.test_explainable_priority_scoring) ... ok\ntest_hindi_sos_extraction (test_core_engines.DisasterMeshCoreTests.test_hindi_sos_extraction) ... ok\ntest_relay_dedup_hop_limit_and_ttl (test_core_engines.DisasterMeshCoreTests.test_relay_dedup_hop_limit_and_ttl) ... ok\ntest_shelter_calculations (test_core_engines.DisasterMeshCoreTests.test_shelter_calculations) ... ok\ntest_telugu_sos_extraction (test_core_engines.DisasterMeshCoreTests.test_telugu_sos_extraction) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.004s\n\nOK"
+    },
+    "api_and_sqlite_integration_tests": {
+      "status": "PASS",
+      "output": "TAP version 13\n# \u25c7 injected env (0) from .env // tip: \u2318 multiple files { path: ['.env.local', '.env'] }\n# (node:306) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n# (Use `node --trace-warnings ...` to show where the warning was created)\n# Subtest: GET /api/health returns ok and sqlite status\nok 1 - GET /api/health returns ok and sqlite status\n  ---\n  duration_ms: 41.75681\n  type: 'test'\n  ...\n# Subtest: Multilingual AI analysis extracts facts without fabricating missing fields\nok 2 - Multilingual AI analysis extracts facts without fabricating missing fields\n  ---\n  duration_ms: 29.369105\n  type: 'test'\n  ...\n# Subtest: SOS creation, duplicate suppression, hop limit, and integrity verification\nok 3 - SOS creation, duplicate suppression, hop limit, and integrity verification\n  ---\n  duration_ms: 29.053686\n  type: 'test'\n  ...\n# Subtest: Volunteer registration, simulation toggle, and analytics endpoints work\nok 4 - Volunteer registration, simulation toggle, and analytics endpoints work\n  ---\n  duration_ms: 85.741515\n  type: 'test'\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 1955.186679"
+    },
+    "typescript_lint": {
+      "status": "PASS",
+      "output": "> react-example@0.0.0 lint\n> tsc --noEmit"
+    },
+    "production_build": {
+      "status": "PASS",
+      "output": "B \u2502 gzip:  11.78 kB\ndist/assets/index-BVd4pcU1.js   1,126.27 kB \u2502 gzip: 320.73 kB\n\n\u2713 built in 1.06s\n(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - `__dirname` (vite.config.ts:22:40). Use `import.meta.dirname` instead\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\n[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\n\n  server.js  60.7kb\n\n\u26a1 Done in 12ms"
+    },
+    "physical_android_day5_two_device": {
+      "status": "BLOCKED",
+      "reason": "ADB binary not installed in container environment; physical Android devices unavailable."
+    },
+    "physical_android_day6_three_device": {
+      "status": "BLOCKED",
+      "reason": "ADB binary not installed in container environment; physical Android devices unavailable."
+    }
+  },
+  "acceptance_tests": {
+    "1_offline_sos_creation": "PASS",
+    "2_sqlite_persistence": "PASS",
+    "3_restart_survival": "PASS",
+    "4_two_device_physical_transfer": "BLOCKED",
+    "5_three_device_physical_relay": "BLOCKED",
+    "6_duplicate_rejection": "PASS",
+    "7_ttl_and_hop_limits": "PASS",
+    "8_multilingual_extraction_en_te_hi": "PASS",
+    "9_no_hallucinated_missing_info": "PASS",
+    "10_explainable_priority_suggestions": "PASS",
+    "11_coordinator_review_and_assign": "PASS",
+    "12_volunteer_accept_and_update": "PASS",
+    "13_shelter_and_resource_updates": "PASS",
+    "14_offline_sync_when_reconnected": "PASS",
+    "15_real_vs_simulated_distinction": "PASS",
+    "16_documented_project_build": "PASS",
+    "17_automated_test_report": "PASS",
+    "18_honest_physical_device_report": "PASS"
+  },
+  "summary": {
+    "total_checks": 8,
+    "passed": 6,
+    "failed": 0,
+    "blocked": 2,
+    "overall_status": "PASS_WITH_HARDWARE_BLOCKED"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "DisasterMesh AI",
+  "description": "Offline Emergency Intelligence & Rescue Coordination Network — When Networks Fail, Humanity Connects.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
